@@ -1,0 +1,24 @@
+{
+  "name": "etbs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node -e \"const { spawn } = require('child_process'); spawn('npm --prefix backend start', { stdio: 'inherit', shell: true }); spawn('npm --prefix frontend run dev', { stdio: 'inherit', shell: true });\"",
+    "dev": "node -e \"const { spawn } = require('child_process'); spawn('npm --prefix backend run dev', { stdio: 'inherit', shell: true }); spawn('npm --prefix frontend run dev', { stdio: 'inherit', shell: true });\"",
+    "backend": "npm --prefix backend run dev",
+    "frontend": "npm --prefix frontend run dev",
+    "test": "npm --prefix backend test",
+    "lint": "npm --prefix frontend run lint",
+    "build": "npm --prefix frontend run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.22.0",
+    "l": "^0.6.0",
+    "react-router-dom": "^7.18.7"
+  }
+}
